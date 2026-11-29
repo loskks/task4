@@ -1,0 +1,234 @@
+@font-face {
+    font-family: "Fleur De Leah";
+    src: url(../fonts/FleurDeLeah-Regular.ttf);
+    font-style: normal;
+    font-weight: 400;
+}
+@font-face {
+    font-family: "Ephesis";
+    src: url(../fonts/Ephesis-Regular.ttf);
+    font-style: normal;
+    font-weight: 400;
+}
+@font-face {
+    font-family: "Manrope";
+    src: url(../fonts/Manrope-Regular.ttf);
+    font-style: normal;
+    font-weight: 400;
+}
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: #fbf6f0;
+    color: #302339;
+    font-family: "Ephesis", "Manrope", sans-serif;
+    font-weight: 400;
+}
+ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+a {
+    color: inherit;
+    text-decoration: none;
+}
+.container {
+    display: flex;
+    flex-direction: column;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 4vw;
+    height: 112px;
+    background: #302339;
+}
+.logo-link {
+    display: block;
+    flex: 0 0 auto;
+}
+.logo {
+    display: block;
+    width: 80px;
+    min-width: 72px;
+    max-width: 112px;
+    height: auto;
+    aspect-ratio: 1/1;
+    object-fit: contain;
+    background: #302339;
+    border-radius: 18px;
+}
+.nav {
+    display: flex;
+    justify-content: flex-end;
+    flex: 1 1 auto;
+    align-items: center;
+    padding-inline-end: 1.5rem;
+}
+.nav ul {
+    display: flex;
+    align-items: center;
+    gap: clamp(0.5rem, 1.5vw, 2rem);   
+}
+.nav-item {
+    display: block;
+    padding: 0.5rem;
+    border-radius: 8px;
+    font-family: "Fleur De Leah", "Manrope", serif;
+    font-weight: 400;
+    font-size: clamp(16px, 1.6vw, 24px);
+    color: #e5cee9;
+    text-shadow: 0.06em 0.06em 0.15em rgba(48, 35, 57, 0.12);
+    transition: color 0.2s, background 0.2s;
+}
+.nav-item:hover {
+    color: #302339;
+    background: #e5cee9;
+}
+.bg {
+    background: url(../img/shapka.jpg);
+    background-position: center;
+    background-size: cover;
+    aspect-ratio: auto;
+    height: calc(100svh - 112px);
+    min-height: 360px;
+    width: 100%;
+    min-width: 0;
+    border-top: #e5cee9 2px solid;
+    border-bottom: #e5cee9 2px solid;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.head {
+    position: relative;
+    margin: 0;
+    font-family: "Fleur De Leah", "Manrope", serif;
+    font-style: normal;
+    font-weight: 400;
+    color: #5e436e;
+    font-size: clamp(120px, 13vw, 200px);
+    letter-spacing: 0.02em;
+    line-height: 1.1;
+    text-shadow: 0.06em 0.06em 0.15em rgba(48, 35, 57, 0.12);
+}
+.name {
+    position: absolute;
+    top: 105%;
+    left: 50%;
+    transform: translateX(-50%);
+    margin: 0;
+    font-family: "Fleur De Leah", "Manrope", serif;
+    font-style: normal;
+    font-weight: 400;
+    color: #5e436e;
+    font-size: clamp(16px, 1.5vw, 22px);
+    letter-spacing: 0.02em;
+    white-space: normal;
+    width: min(80vw, 560px);
+    text-align: center;
+    line-height: 1.6;
+    text-shadow: 0.06em 0.06em 0.15em rgba(48, 35, 57, 0.12);
+}
+.card {
+    display: flex;
+    margin: 48px auto;
+    align-items: center;
+    gap: 32px;
+    width: min(84vw, 1200px);
+}
+.text, .izdelie {flex: 1 1 50%;}
+.text {
+    font-family: "Ephesis", "Manrope", sans-serif;
+    font-weight: 400;
+    font-size: clamp(16px, 1.35vw, 21px);
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    text-align: center;
+}
+.accent {
+    font-family: "Fleur De Leah", "Manrope", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.2em;
+}
+.price {
+    font-family: "Ephesis", "Manrope", sans-serif;
+    font-weight: 400;
+    color: #302339;
+}
+.izdelie img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 18px;
+}
+footer {
+    display: flex;
+    justify-content: space-around;
+    color: #e5cee9;
+    background: #302339;
+    align-items: center;
+    gap: 1.5rem 0;
+    padding: 2rem 4vw;
+}
+.icon-block {
+    display: flex;
+    gap: clamp(24px, 2.5vw, 38px);
+    justify-content: space-around;
+    flex: 1 1 auto;
+}
+.icon {
+    display: inline-block;
+    padding: 0.5rem;
+    border-radius: 8px;
+    font-size: calc(0.5rem + 1.5vw);
+    text-shadow: 0.06em 0.06em 0.15em rgba(48, 35, 57, 0.12);
+    color: #e5cee9;
+    transition: color 0.2s, background 0.2s;
+}
+.icon:hover {
+    background: #e5cee9;
+    color: #302339;
+}
+.footer-nav {
+    display: flex;
+    justify-content: space-around;
+    flex: 1 1 auto;
+    gap: 1.5rem 0;
+}
+.footer-nav ul {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+.footer-nav-item a {
+    display: block;
+    font-family: "Ephesis", "Manrope", sans-serif;
+    font-weight: 400;
+    font-size: clamp(14px, 1.1vw, 17px);
+    padding: 0.5rem;
+    border-radius: 8px;
+    color: #e5cee9;
+    transition: color 0.2s, background 0.2s;
+    text-shadow: 0.06em 0.06em 0.15em rgba(48, 35, 57, 0.12);
+}
+.footer-nav-item a:hover {
+    background: #e5cee9;
+    color: #302339;
+}
+.mobile-header {
+    display: none;
+}
+/* Отступ для переходов по якорям под мобильной шапкой. */
+[id] { scroll-margin-top: 84px; }
+a:focus-visible { outline: 2px solid #9671a8; outline-offset: 4px; }
